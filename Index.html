@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon Games</title>
+    <style>
+        body { background: #18191c; color: white; font-family: sans-serif; margin: 0; padding: 20px; }
+        header { text-align: center; margin-bottom: 20px; }
+        input { width: 100%; max-width: 400px; padding: 10px; border-radius: 5px; border: none; margin-top: 10px;}
+        .game-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin-top: 20px; }
+        .game-card { background: #24252a; padding: 20px; border-radius: 8px; text-align: center; }
+        .game-card a { color: #1e87f0; text-decoration: none; font-weight: bold; display: block; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cartoon Games</h1>
+        <input type="text" placeholder="Search games...">
+    </header>
+    <div class="game-grid">
+        <div class="game-card"><h3>Game 1</h3><a href="#">Play Now</a></div>
+        <div class="game-card"><h3>Game 2</h3><a href="#">Play Now</a></div>
+        <div class="game-card"><h3>Game 3</h3><a href="#">Play Now</a></div>
+    </div>
+</body>
+</html>
